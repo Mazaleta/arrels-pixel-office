@@ -443,6 +443,8 @@ coverage/
 __pycache__/
 .pytest_cache/
 .venv/
+.test-tmp/
+.pytest-run-*/
 venv/
 data/
 *.db

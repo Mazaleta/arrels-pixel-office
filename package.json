@@ -1,0 +1,12 @@
+{
+  "name": "arrels-pixel-office",
+  "private": true,
+  "packageManager": "pnpm@11.9.0",
+  "scripts": {
+    "dev": "pnpm --filter @arrels/office dev",
+    "build": "pnpm --filter @arrels/office build",
+    "test": "pnpm --filter @arrels/office test",
+    "typecheck": "pnpm --filter @arrels/office typecheck",
+    "preview": "pnpm --filter @arrels/office preview"
+  }
+}
